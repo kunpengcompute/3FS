@@ -931,7 +931,7 @@ The command output is as follows:
 
       ```txt
       allow_empty_node_id = true 
-      node_id = 10001   	# Update the node ID. The node ID of each storage node must be unique.
+      node_id = 10001  # Update the node ID. The node ID of each storage node must be unique.
       ```
 
    3. Press **Esc** to exit the insert mode. Type **:wq!** and press **Enter** to save the file and exit.
